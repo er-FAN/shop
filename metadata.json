@@ -1,0 +1,6 @@
+{
+  "name": "Kanso Goods",
+  "description": "Architectural home objects, sculptural lighting, ceramics, and everyday craft designed to endure.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
